@@ -25,6 +25,14 @@
     "directories": {
       "output": "dist"
     },
+    "protocols": [
+      {
+        "name": "Nekochannel",
+        "schemes": [
+          "nekochannel"
+        ]
+      }
+    ],
     "linux": {
       "target": [
         "AppImage"
