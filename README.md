@@ -4,6 +4,10 @@ Desktop multi-account WhatsApp hub with a local SQLite archive, AI chat (WA Engi
 
 User guide (Indonesian, with screenshots): [docs/guide.md](docs/guide.md).
 
+![Nekochannel main window: account sidebar, WhatsApp (censored), WA Engine docked on the right](docs/img/jendela-utama.png)
+
+*Screenshots use an isolated profile with sample data only; the WhatsApp area is always censored before saving. Regenerate with `node scripts/docs-shots.js`.*
+
 ## Implemented
 
 - Isolated persistent account sessions, QR login, live background capture (`backgroundThrottling:false`).
@@ -33,9 +37,11 @@ idle minutes (0 disables it, the default; maximum 1440). Unlock requires new use
 activity before the next idle lock. Settings and password changes are disabled
 while locked. Preferences survive restart; the locked state itself does not.
 
-The opaque native fullscreen shield covers each attached display independently,
-including embedded WhatsApp views, and survives hiding/reopening the main window.
-Close, reload shortcuts and normal app quit are blocked until unlock. This is
+The lock shield is an opaque overlay inside the Nekochannel window only (not
+fullscreen): it covers the sidebar, WhatsApp views, WA Engine and Settings, hides
+those views while locked, and survives hiding/reopening the main window. Other
+applications and displays stay usable. Reload shortcuts and normal app quit are
+blocked until unlock. This is
 **not an OS lock**: force quit, process termination, OS/window-manager switching,
 other applications, screen recording and privileged debugging remain outside its
 security boundary. Blur is cosmetic, may briefly appear during page load, and does

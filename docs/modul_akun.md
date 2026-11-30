@@ -9,13 +9,13 @@ nanti) dan shell mendelegasikan perilaku ke adapter channel-nya.
 ## UI
 
 - Sidebar kiri: grup per channel → daftar akun (label + status dot), tombol
-  `+ Add akun` per channel, tombol tab Agent.
+  `+ Tambah akun` per channel, tombol tab Agent.
 - Kanan: `WebContentsView` akun aktif, atau tab agent.
 - Status per akun: `connected` / `QR pending` / `reconnecting` + dot health server (4317).
 
 ## Perilaku kunci
 
-- Add akun → adapter channel menyiapkan partition `persist:<channel>-<n>`
+- Tambah akun → adapter channel menyiapkan partition `persist:<channel>-<n>`
   (n = index akun per channel, stabil) + load URL layanan (WA: `web.whatsapp.com`).
   QR tampil di dalam view sendiri; user scan dari HP.
   Session persist otomatis di partition — QR cuma sekali.

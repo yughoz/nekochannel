@@ -101,7 +101,7 @@ const STR = {
     lockTitle: 'Nekochannel terkunci', lockUnlock: 'Buka kunci',
     lockIncorrect: 'Kata sandi salah atau terlalu cepat. Tunggu sebelum mencoba lagi.',
     lockCeiling: 'Pelindung visual aplikasi, bukan pengganti kunci OS. Gunakan kunci sistem untuk keamanan perangkat.',
-    addAccount: '+ Add akun',
+    addAccount: '+ Tambah akun',
     accountRename: 'Rename label', accountIcon: 'Ganti icon…', accountIconReset: 'Tanpa icon (inisial)',
     accountReload: 'Reload halaman',
     accountDelete: 'Delete akun', accountDeleteArmed: 'Klik lagi untuk hapus',
